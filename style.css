@@ -1,0 +1,1412 @@
+/* ===================================================
+   GOOGLE FONT
+=================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ===================================================
+   COLORS
+=================================================== */
+
+:root{
+
+    --background:#F2F5F8;
+    --background2:#E2E8EF;
+
+    --surface:#FFFFFF;
+
+    --primary:#344054;
+    --primary-dark:#243246;
+
+    --accent:#5E7566;
+    --accent-light:#7A9A81;
+
+    --border:#D5DDE6;
+
+    --text:#101828;
+    --muted:#667085;
+
+    --delete:#7A9A81;
+    --delete-dark:#5F7565;
+
+    --shadow:
+        0 10px 25px rgba(15,23,42,.08),
+        0 2px 10px rgba(15,23,42,.04);
+
+}
+
+/* ===================================================
+   RESET
+=================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    overflow-x:hidden;
+    font-family:'Inter',sans-serif;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:50px 25px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #F5F7FA,
+        #E8EDF4,
+        #DCE4EC
+    );
+}
+
+/* ===================================================
+   CONTAINER
+=================================================== */
+
+.container{
+
+    width:100%;
+    max-width:860px;
+
+    background:#fff;
+
+    border:1px solid var(--border);
+
+    border-radius:24px;
+
+    padding:42px;
+
+    box-shadow:var(--shadow);
+
+}
+
+/* ===================================================
+   HEADER
+=================================================== */
+
+.header{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:18px;
+
+    margin-bottom:35px;
+
+}
+
+.logo{
+
+    width:64px;
+    height:64px;
+
+    border-radius:18px;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--accent),
+        var(--accent-light)
+    );
+
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:30px;
+    font-weight:700;
+
+    box-shadow:
+    0 10px 25px rgba(94,117,102,.25);
+
+}
+
+.title h1{
+
+    margin:0;
+
+    color:var(--primary);
+
+    font-size:34px;
+
+    font-weight:700;
+
+}
+
+.title p{
+
+    margin-top:4px;
+
+    color:var(--muted);
+
+    font-size:14px;
+
+}
+
+/* ===================================================
+   INPUT SECTION
+=================================================== */
+
+.task-input{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    margin-bottom:28px;
+
+}
+
+/* INPUTS */
+
+.task-input input,
+#dueDate{
+
+    flex:1;
+
+    height:58px;
+
+    padding:0 20px;
+
+    border:2px solid var(--border);
+
+    border-radius:14px;
+
+    background:#FAFBFC;
+
+    color:var(--text);
+
+    font-size:15px;
+
+    transition:.3s;
+
+    box-shadow:
+    inset 0 2px 4px rgba(0,0,0,.02);
+
+}
+
+#dueDate{
+
+    flex:none;
+
+    width:170px;
+
+    cursor:pointer;
+
+}
+
+.task-input input::placeholder{
+
+    color:#98A2B3;
+
+}
+
+.task-input input:hover,
+#dueDate:hover{
+
+    border-color:#B7C2CF;
+
+}
+
+.task-input input:focus,
+#dueDate:focus{
+
+    outline:none;
+
+    border-color:var(--accent);
+
+    box-shadow:
+    0 0 0 5px rgba(94,117,102,.15);
+
+}
+
+/* ADD BUTTON */
+
+.task-input button{
+
+    height:58px;
+
+    padding:0 34px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #344054,
+        #475467
+    );
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:
+    0 8px 18px rgba(52,64,84,.18);
+
+}
+
+.task-input button:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+    0 14px 28px rgba(52,64,84,.24);
+
+}
+
+/* SEARCH */
+
+#searchTask{
+
+    width:100%;
+
+    height:56px;
+
+    padding:0 20px;
+
+    margin-bottom:30px;
+
+    border:2px solid var(--border);
+
+    border-radius:14px;
+
+    background:#FAFBFC;
+
+    font-size:15px;
+
+    transition:.3s;
+
+    box-shadow:
+    inset 0 2px 4px rgba(0,0,0,.02);
+
+}
+
+#searchTask:focus{
+
+    outline:none;
+
+    border-color:var(--accent);
+
+    box-shadow:
+    0 0 0 5px rgba(94,117,102,.15);
+
+}
+/* ===================================================
+   FILTER BUTTONS
+=================================================== */
+
+.filters{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:14px;
+
+    margin-bottom:30px;
+
+}
+
+.filters button{
+
+    padding:12px 26px;
+
+    background:#FFFFFF;
+
+    border:1px solid var(--border);
+
+    border-radius:30px;
+
+    color:var(--primary);
+
+    font-size:14px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:all .3s ease;
+
+    box-shadow:
+        0 2px 6px rgba(15,23,42,.03);
+
+}
+
+.filters button:hover{
+
+    background:linear-gradient(
+        135deg,
+        #344054,
+        #475467
+    );
+
+    color:#FFFFFF;
+
+    border-color:#344054;
+
+    transform:translateY(-2px);
+
+}
+
+.filters button:active{
+
+    transform:scale(.98);
+
+}
+
+/* ===================================================
+   TOOLBAR
+=================================================== */
+
+.toolbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:28px;
+
+    flex-wrap:wrap;
+
+}
+
+/* ===================================================
+   TASK COUNTER
+=================================================== */
+
+#counter{
+
+    padding:12px 18px;
+
+    background:#FFFFFF;
+
+    border:1px solid var(--border);
+
+    border-radius:12px;
+
+    color:var(--primary);
+
+    font-size:14px;
+
+    font-weight:600;
+
+    box-shadow:
+        0 3px 10px rgba(15,23,42,.05);
+
+}
+
+/* ===================================================
+   TOOLBAR BUTTONS
+=================================================== */
+
+#darkModeBtn,
+#clearAllBtn{
+
+    height:46px;
+
+    padding:0 22px;
+
+    border:none;
+
+    border-radius:12px;
+
+    color:white;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:all .3s ease;
+
+}
+
+/* ==========================
+   DARK MODE BUTTON
+========================== */
+
+#darkModeBtn{
+
+    background:linear-gradient(
+        135deg,
+        #344054,
+        #475467
+    );
+
+    box-shadow:
+        0 8px 18px rgba(52,64,84,.18);
+
+}
+
+#darkModeBtn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 12px 24px rgba(52,64,84,.24);
+
+}
+
+/* ==========================
+   CLEAR ALL BUTTON
+========================== */
+
+#clearAllBtn{
+
+    background:linear-gradient(
+        135deg,
+        #7A9A81,
+        #5F7565
+    );
+
+    box-shadow:
+        0 8px 18px rgba(95,117,101,.22);
+
+}
+
+#clearAllBtn:hover{
+
+    background:linear-gradient(
+        135deg,
+        #5F7565,
+        #4D6355
+    );
+
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 12px 24px rgba(95,117,101,.28);
+
+}
+
+/* ===================================================
+   SEARCH BAR EXTRA POLISH
+=================================================== */
+
+#searchTask:hover{
+
+    border-color:#B5C1CF;
+
+}
+
+/* ===================================================
+   INPUT HOVER EFFECTS
+=================================================== */
+
+.task-input input:hover,
+#dueDate:hover{
+
+    background:#FFFFFF;
+
+}
+
+.task-input input:focus,
+#searchTask:focus,
+#dueDate:focus{
+
+    background:#FFFFFF;
+
+}
+/* ===================================================
+   TASK LIST
+=================================================== */
+
+#taskList{
+
+    list-style:none;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+
+/* ===================================================
+   TASK CARD
+=================================================== */
+
+#taskList li{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    min-height:84px;
+
+    padding:20px 22px;
+
+    background:#FFFFFF;
+
+    border:1px solid #E5E7EB;
+
+    border-left:6px solid var(--accent);
+
+    border-radius:18px;
+
+    box-shadow:
+        0 6px 18px rgba(15,23,42,.05);
+
+    transition:all .30s ease;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* Top Glow */
+
+#taskList li::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:3px;
+
+    background:linear-gradient(
+        90deg,
+        #7A9A81,
+        #AFC2B2
+    );
+
+    opacity:0;
+
+    transition:.3s;
+
+}
+
+#taskList li:hover{
+
+    transform:translateY(-5px);
+
+    border-color:#CBD5E1;
+
+    box-shadow:
+        0 15px 35px rgba(15,23,42,.12);
+
+}
+
+#taskList li:hover::before{
+
+    opacity:1;
+
+}
+
+
+/* ===================================================
+   CHECKBOX
+=================================================== */
+
+#taskList input[type="checkbox"]{
+
+    width:22px;
+
+    height:22px;
+
+    cursor:pointer;
+
+    accent-color:#5E7566;
+
+    flex-shrink:0;
+
+}
+
+
+/* ===================================================
+   TASK TEXT
+=================================================== */
+
+#taskList span{
+
+    flex:1;
+
+    color:var(--text);
+
+    font-size:15px;
+
+    font-weight:500;
+
+    line-height:1.6;
+
+    word-break:break-word;
+
+}
+
+.completed{
+
+    color:#98A2B3;
+
+    text-decoration:line-through;
+
+}
+
+
+/* ===================================================
+   DUE DATE BADGE
+=================================================== */
+
+.task-date{
+
+    display:inline-block;
+
+    margin-top:8px;
+
+    padding:4px 10px;
+
+    background:#F2F4F7;
+
+    border-radius:20px;
+
+    color:#667085;
+
+    font-size:12px;
+
+    font-weight:600;
+
+}
+
+
+/* ===================================================
+   ACTION BUTTONS
+=================================================== */
+
+.edit-btn,
+.delete-btn{
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:10px 18px;
+
+    color:white;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:all .3s ease;
+
+    white-space:nowrap;
+
+}
+
+
+/* ===================================================
+   EDIT BUTTON
+=================================================== */
+
+.edit-btn{
+
+    background:linear-gradient(
+        135deg,
+        #475467,
+        #344054
+    );
+
+    box-shadow:
+        0 6px 14px rgba(52,64,84,.18);
+
+}
+
+.edit-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 10px 22px rgba(52,64,84,.25);
+
+}
+
+
+/* ===================================================
+   DELETE BUTTON
+=================================================== */
+
+.delete-btn{
+
+    background:linear-gradient(
+        135deg,
+        #7A9A81,
+        #5F7565
+    );
+
+    box-shadow:
+        0 6px 14px rgba(95,117,101,.22);
+
+}
+
+.delete-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 10px 22px rgba(95,117,101,.30);
+
+}
+
+
+/* ===================================================
+   EMPTY STATE
+=================================================== */
+
+#taskList:empty::after{
+
+    content:"✨ No tasks yet";
+
+    display:block;
+
+    text-align:center;
+
+    padding:55px;
+
+    background:#FAFBFC;
+
+    border:2px dashed #D6DCE5;
+
+    border-radius:18px;
+
+    color:#98A2B3;
+
+    font-size:16px;
+
+    font-weight:600;
+
+}
+
+
+/* ===================================================
+   PREMIUM MICRO ANIMATIONS
+=================================================== */
+
+button{
+
+    transition:all .25s ease;
+
+}
+
+button:active{
+
+    transform:scale(.96);
+
+}
+
+.task-input input,
+#searchTask,
+#dueDate{
+
+    transition:all .3s ease;
+
+}
+
+.task-input input:hover,
+#searchTask:hover,
+#dueDate:hover{
+
+    border-color:#BFC9D5;
+
+}
+
+#taskList li:hover{
+
+    border-left-width:8px;
+
+}
+
+
+/* ===================================================
+   PREMIUM SCROLLBAR
+=================================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#EEF2F7;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#B8C1CC;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#8C99A8;
+
+}
+
+
+/* ===================================================
+   TEXT SELECTION
+=================================================== */
+
+::selection{
+
+    background:#5E7566;
+
+    color:white;
+
+}
+/* ===================================================
+   PREMIUM DARK MODE
+=================================================== */
+/* Search Bar */
+body.dark #searchTask{
+    background:#344054;
+    color:#FFFFFF;
+    border:1px solid #667085;
+    caret-color:#FFFFFF;
+}
+
+body.dark #searchTask::placeholder{
+    color:#D0D5DD;
+}
+
+/* When typing */
+body.dark #searchTask:focus{
+    color:#FFFFFF;
+    background:#344054;
+}
+
+/* Task Input */
+body.dark #taskInput{
+    background:#344054;
+    color:#FFFFFF;
+    caret-color:#FFFFFF;
+}
+
+body.dark #taskInput::placeholder{
+    color:#D0D5DD;
+}
+
+/* Due Date */
+body.dark #dueDate{
+    background:#344054;
+    color:#FFFFFF;
+}
+
+/* Fix browser autofill */
+body.dark input:-webkit-autofill,
+body.dark input:-webkit-autofill:hover,
+body.dark input:-webkit-autofill:focus{
+    -webkit-text-fill-color:#FFFFFF;
+    -webkit-box-shadow:0 0 0px 1000px #344054 inset;
+    transition:background-color 5000s ease-in-out 0s;
+}
+
+body.dark{
+
+    background:
+    radial-gradient(circle at top,#233243,#111827);
+
+}
+
+body.dark .container{
+
+    background:#273549;
+
+    border:1px solid #475467;
+
+    box-shadow:
+        0 30px 60px rgba(0,0,0,.35);
+
+}
+
+body.dark .logo{
+
+    background:linear-gradient(
+        135deg,
+        #7A9A81,
+        #5F7565
+    );
+
+}
+
+body.dark h1{
+
+    color:#FFFFFF;
+
+}
+
+body.dark .title p{
+
+    color:#D0D5DD;
+
+}
+
+/* Inputs */
+
+body.dark input,
+body.dark #searchTask,
+body.dark #dueDate{
+
+    background:#344054;
+
+    border:1px solid #667085;
+
+    color:#FFFFFF;
+
+}
+
+body.dark input::placeholder{
+
+    color:#D0D5DD;
+
+}
+
+body.dark input:focus,
+body.dark #searchTask:focus,
+body.dark #dueDate:focus{
+
+    border-color:#7A9A81;
+
+    box-shadow:
+        0 0 0 4px rgba(122,154,129,.18);
+
+}
+
+/* Filters */
+
+body.dark .filters button{
+
+    background:#344054;
+
+    color:#FFFFFF;
+
+    border:1px solid #667085;
+
+}
+
+body.dark .filters button:hover{
+
+    background:#5F7565;
+
+    border-color:#5F7565;
+
+}
+
+/* Counter */
+
+body.dark #counter{
+
+    background:#344054;
+
+    color:white;
+
+    border:1px solid #667085;
+
+}
+
+/* Toolbar */
+
+body.dark #darkModeBtn{
+
+    background:linear-gradient(
+        135deg,
+        #5F7565,
+        #7A9A81
+    );
+
+}
+
+body.dark #clearAllBtn{
+
+    background:linear-gradient(
+        135deg,
+        #7A9A81,
+        #5F7565
+    );
+
+}
+
+/* Cards */
+
+body.dark #taskList li{
+
+    background:#344054;
+
+    border:1px solid #667085;
+
+    border-left:6px solid #7A9A81;
+
+}
+
+body.dark #taskList li::before{
+
+    background:linear-gradient(
+        90deg,
+        #7A9A81,
+        #A8C0AF
+    );
+
+}
+
+body.dark #taskList li:hover{
+
+    box-shadow:
+        0 18px 40px rgba(0,0,0,.30);
+
+}
+
+body.dark #taskList span{
+
+    color:#F8FAFC;
+
+}
+
+body.dark .completed{
+
+    color:#98A2B3;
+
+}
+
+body.dark .task-date{
+
+    background:#475467;
+
+    color:#D0D5DD;
+
+}
+
+/* Empty */
+
+body.dark #taskList:empty::after{
+
+    background:#344054;
+
+    border-color:#667085;
+
+    color:#D0D5DD;
+
+}
+
+/* Buttons */
+
+body.dark .edit-btn{
+
+    background:linear-gradient(
+        135deg,
+        #667085,
+        #475467
+    );
+
+}
+
+body.dark .delete-btn{
+
+    background:linear-gradient(
+        135deg,
+        #7A9A81,
+        #5F7565
+    );
+
+}
+
+
+/* ===================================================
+   RESPONSIVE
+=================================================== */
+
+@media (max-width:768px){
+
+    body{
+
+        padding:20px;
+
+        align-items:flex-start;
+
+    }
+
+    .container{
+
+        padding:28px;
+
+        border-radius:22px;
+
+    }
+
+    .header{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        gap:12px;
+
+    }
+
+    .title h1{
+
+        text-align:center;
+
+        font-size:30px;
+
+    }
+
+    .title p{
+
+        text-align:center;
+
+    }
+
+    .task-input{
+
+        flex-wrap:wrap;
+
+        gap:12px;
+
+    }
+
+    .task-input input{
+
+        flex:1 1 100%;
+
+    }
+
+    #dueDate{
+
+        width:100%;
+
+    }
+
+    .task-input button{
+
+        width:100%;
+
+    }
+
+    .filters{
+
+        flex-wrap:wrap;
+
+        gap:10px;
+
+    }
+
+    .filters button{
+
+        flex:1;
+
+        min-width:110px;
+
+    }
+
+    .toolbar{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+    #counter{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    #darkModeBtn,
+    #clearAllBtn{
+
+        width:100%;
+
+    }
+
+    #taskList li{
+
+        flex-wrap:wrap;
+
+        gap:14px;
+
+        padding:18px;
+
+    }
+
+    .edit-btn,
+    .delete-btn{
+
+        flex:1;
+
+        text-align:center;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .container{
+
+        padding:22px;
+
+        border-radius:18px;
+
+    }
+
+    .logo{
+
+        width:54px;
+
+        height:54px;
+
+        font-size:24px;
+
+    }
+
+    .title h1{
+
+        font-size:26px;
+
+    }
+
+    .title p{
+
+        font-size:13px;
+
+    }
+
+    .task-input input,
+    .task-input button,
+    #dueDate{
+
+        height:50px;
+
+        font-size:14px;
+
+    }
+
+    #searchTask{
+
+        height:50px;
+
+        font-size:14px;
+
+    }
+
+    .filters button{
+
+        padding:10px 16px;
+
+        font-size:13px;
+
+    }
+
+    #taskList span{
+
+        font-size:14px;
+
+    }
+
+    .edit-btn,
+    .delete-btn{
+
+        padding:9px 14px;
+
+        font-size:12px;
+
+    }
+
+}
+
+
+/* ===================================================
+   PREMIUM TOUCHES
+=================================================== */
+
+button{
+
+    letter-spacing:.3px;
+
+}
+
+input{
+
+    font-family:'Inter',sans-serif;
+
+}
+
+h1{
+
+    user-select:none;
+
+}
+
+.container{
+
+    animation:fadeUp .6s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
